@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    color:white;
+}
+body{
+    background-color:#7A7A73;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    margin-top:2rem; 
+}
+h2{
+    position:relative;
+    top:10px;
+    text-align:center;
+    text-shadow:0px 0px 5px rgba(255,255,255,0.7);
+}
+h6{
+    display:flex;
+    align-items:center;
+    justify-content: flex-end;
+}
+.allfiles{
+    position:relative;
+    max-width: 380px;
+    width:100%;
+    height:auto;
+    border-radius:0.7rem;
+    background-color: #17313E;
+    box-shadow:0px 0px 5px rgba(255,255,255,0.7);
+
+}
+.bigbox {
+   height:100px;
+   width:92%;
+   position:relative;
+   top:10px;
+   margin:1rem;
+   font-size: 1.5rem;
+   box-shadow:0px 0px 5px rgba(255,255,255,0.7);
+   background-color:#17313E;
+   border-radius:0.5rem;
+   outline:none;
+}
+.shortbox{
+    
+    border-radius: 0.7rem;
+    margin:1rem;
+    margin-bottom: 0px;
+    box-shadow:0px 0px 5px rgba(255,255,255,0.7);
+    text-shadow:0px 0px 5px rgba(255,255,255,0.7);
+
+}
+.bux{
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    padding-top:1.5rem; 
+}
+.box5{
+    padding-bottom:1.5rem;
+}
+.mini{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:55px;
+    width:55px;
+    box-shadow:0px 0px 5px rgba(255,255,255,0.7);
+    border-radius:0.3rem;
+    font-size:1.5rem;
+    font-weight: 600;
+    transition: transform 0.2s ease;
+}
+.mini:hover{
+    font-weight: 700;
+    height:55px;
+    width:55px;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+.equalto{
+    width:140px;
+}
+.equalto:hover{
+    width:140px;
+    cursor:pointer;
+}
